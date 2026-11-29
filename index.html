@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Le Van Chien — Technical Lead &amp; Solution Architect</title>
+  <meta name="description" content="Technical Lead &amp; Solution Architect with 14+ years of experience building scalable PHP, Python/Django, and AWS cloud systems for Japanese and Vietnamese enterprise markets.">
+  <meta property="og:title" content="Le Van Chien — Technical Lead &amp; Solution Architect">
+  <meta property="og:description" content="14+ years in Backend Architecture, Multi-Tenant Systems, Retail ERP/POS, Payment Gateways, and AWS Cloud Engineering.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://chienle.github.io/">
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --ink-muted: #475569;
+      --border: #e2e8f0;
+      --accent: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --tag-bg: #f1f5f9;
+      --tag-ink: #334155;
+    }
+
+    @page {
+      size: A4;
+      margin: 13mm 15mm;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 28px 16px 56px;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 14.5px;
+      line-height: 1.58;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .toolbar {
+      max-width: 860px;
+      margin: 0 auto 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .toolbar-note {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    .toolbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .btn:hover {
+      border-color: #cbd5e1;
+      background: #f1f5f9;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: #1e40af;
+      border-color: #1e40af;
+      color: #ffffff;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      overflow: hidden;
+      background: var(--surface);
+    }
+
+    .lang-switch button {
+      border: none;
+      background: transparent;
+      padding: 6px 11px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      cursor: pointer;
+    }
+
+    .lang-switch button.active {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .sheet {
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 40px 44px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+    }
+
+    header {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 18px;
+      margin-bottom: 22px;
+    }
+
+    h1 {
+      margin: 0 0 4px;
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: -0.4px;
+      color: var(--ink);
+    }
+
+    .headline {
+      font-size: 15.5px;
+      font-weight: 600;
+      color: var(--accent);
+      margin: 0 0 10px;
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 16px;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+    }
+
+    .contact-row a,
+    .contact-btn {
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1px dotted #94a3b8;
+      background: none;
+      border-top: none;
+      border-left: none;
+      border-right: none;
+      padding: 0;
+      font: inherit;
+      cursor: pointer;
+    }
+
+    .contact-row a:hover,
+    .contact-btn:hover {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+
+    section {
+      margin-bottom: 22px;
+    }
+
+    section:last-child {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.9px;
+      color: var(--ink);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 5px;
+      page-break-after: avoid;
+    }
+
+    .summary {
+      margin: 0;
+      color: var(--ink);
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 165px 1fr;
+      gap: 7px 14px;
+      font-size: 13.8px;
+    }
+
+    .skill-cat {
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .skill-val {
+      color: var(--ink-muted);
+    }
+
+    .role {
+      margin-bottom: 18px;
+    }
+
+    .role:last-child {
+      margin-bottom: 0;
+    }
+
+    .role-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+      page-break-after: avoid;
+    }
+
+    .role-title {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--ink);
+      margin: 0;
+    }
+
+    .role-company {
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .role-meta {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      white-space: nowrap;
+    }
+
+    ul {
+      margin: 7px 0 0;
+      padding-left: 19px;
+    }
+
+    li {
+      margin-bottom: 5px;
+      color: var(--ink);
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    .tech-line {
+      margin-top: 6px;
+      font-size: 12.8px;
+      color: var(--ink-muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    .compact-list {
+      list-style: disc;
+    }
+
+    [data-lang] {
+      display: none;
+    }
+
+    html[lang="en"] [data-lang="en"],
+    html[lang="vi"] [data-lang="vi"] {
+      display: block;
+    }
+
+    html[lang="en"] span[data-lang="en"],
+    html[lang="vi"] span[data-lang="vi"] {
+      display: inline;
+    }
+
+    @media (max-width: 680px) {
+      .sheet {
+        padding: 24px 20px;
+      }
+      .skills-grid {
+        grid-template-columns: 1fr;
+        gap: 3px;
+      }
+      .skill-cat {
+        margin-top: 6px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+        font-size: 10pt;
+        line-height: 1.42;
+      }
+      .toolbar {
+        display: none !important;
+      }
+      .sheet {
+        border: none;
+        border-radius: 0;
+        box-shadow: none;
+        padding: 0;
+        max-width: none;
+      }
+      a, .contact-btn {
+        color: var(--ink) !important;
+        border-bottom: none !important;
+      }
+      .role, section {
+        break-inside: avoid-page;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <span class="toolbar-note">
+      <span data-lang="en">Public Portfolio CV · Client-NDA Safe</span>
+      <span data-lang="vi">Hồ sơ công khai trên GitHub Pages · Đã ẩn danh NDA khách hàng</span>
+    </span>
+    <div class="toolbar-actions">
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button type="button" id="btn-en" class="active" onclick="setLang('en')">EN</button>
+        <button type="button" id="btn-vi" onclick="setLang('vi')">VI</button>
+      </div>
+      <button type="button" class="btn btn-primary" onclick="window.print()">
+        <span data-lang="en">Print / Save PDF</span>
+        <span data-lang="vi">In / Lưu PDF</span>
+      </button>
+    </div>
+  </div>
+
+  <main class="sheet">
+    <header>
+      <h1>
+        <span data-lang="en">Le Van Chien</span>
+        <span data-lang="vi">Lê Văn Chiến</span>
+      </h1>
+      <p class="headline">Technical Lead &amp; Solution Architect — Backend, Multi-Tenant &amp; AWS Cloud Systems</p>
+      <div class="contact-row">
+        <span>Hanoi, Vietnam</span>
+        <span>·</span>
+        <a href="https://linkedin.com/in/levanchien" target="_blank" rel="noopener">linkedin.com/in/levanchien</a>
+        <span>·</span>
+        <a href="https://github.com/chienle" target="_blank" rel="noopener">github.com/chienle</a>
+        <span>·</span>
+        <button type="button" class="contact-btn" id="email-btn" onclick="revealEmail()">
+          <span data-lang="en">Show Contact Email</span>
+          <span data-lang="vi">Hiện Email Liên Hệ</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- ENGLISH VERSION -->
+    <div data-lang="en">
+      <section>
+        <h2>Professional Summary</h2>
+        <p class="summary">
+          Technical Lead and Senior Software Engineer with <strong>14+ years of experience</strong> architecting, delivering, and scaling enterprise web platforms across the <strong>Japanese and Vietnamese markets</strong> (Retail ERP/POS, Multi-Tenant Ticketing, Government Payment Gateway, Healthcare, E-commerce). Deep expertise in the <strong>PHP ecosystem (Laravel, CakePHP, Yii)</strong>, successfully expanded into <strong>Python (Django REST Framework)</strong>, modern frontend frameworks (<strong>Vue 3, React, Next.js</strong>), and <strong>AWS Cloud infrastructure</strong>. Proven track record leading teams of <strong>3–15 engineers</strong> across concurrent projects, focusing on Solution Architecture and Engineering Leadership.
+        </p>
+      </section>
+
+      <section>
+        <h2>Core Competencies &amp; Technical Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-cat">Architecture &amp; Systems</div>
+          <div class="skill-val">System Design, Multi-Tenant Architecture, Multi-Database Routing, Legacy Migration, Offline-First POS (IndexedDB), Payment &amp; Escrow Flows, JWT/RBAC, OpenAPI/Swagger</div>
+
+          <div class="skill-cat">Backend</div>
+          <div class="skill-val">PHP 7.x–8.x (Laravel 5–12, CakePHP, Yii/Yii2, CodeIgniter), Python (Django 5.x, Django REST Framework), Node.js</div>
+
+          <div class="skill-cat">Data, Cache &amp; Search</div>
+          <div class="skill-val">PostgreSQL, MySQL, MariaDB, Oracle, SQL Server, MongoDB, Redis (Caching &amp; Pub/Sub), Memcache, Elasticsearch, Sphinx Search</div>
+
+          <div class="skill-cat">Cloud &amp; DevOps</div>
+          <div class="skill-val">AWS (ECS, RDS, S3, Lambda, CloudFront, SES, CloudWatch, Glacier Deep Archive, CodeBuild), Docker, Sakura Cloud, CI/CD (AWS CodeBuild, GitHub Actions, CircleCI, Bitbucket Pipelines)</div>
+
+          <div class="skill-cat">Frontend</div>
+          <div class="skill-val">Vue 3 (Vuetify, Pinia, Vite), React 19, TypeScript, Next.js, Tailwind CSS, MUI, AG Grid</div>
+
+          <div class="skill-cat">Engineering Practices</div>
+          <div class="skill-val">Code Review Governance, PHPStan, PHPUnit, Jest, Storybook, Mermaid/Draw.io, AI-Assisted Engineering (Claude, Gemini, GitHub Copilot)</div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Work Experience</h2>
+
+        <article class="role">
+          <div class="role-header">
+            <h3 class="role-title"><span class="role-company">VTI Group</span> — PHP Leader / Technical Lead</h3>
+            <span class="role-meta">09/2024 – Present · Japan Market</span>
+          </div>
+          <ul>
+            <li><strong>Multi-Project Technical Leadership:</strong> Led 3–10 engineers across 5+ concurrent Japanese enterprise engagements (Retail ERP, Sports Ticketing, Secondary Resale, Pharmacy, POS); defined coding standards, code review gates, and AWS CI/CD pipelines (CodeBuild + ECS blue-green deployment).</li>
+            <li><strong>Enterprise Retail Distribution &amp; Operations Platform (2026 – Present | Team: 4):</strong> Expanded into Python/Django 5.x, DRF, PostgreSQL, and Vue 3 to architect and deliver 8 core domain modules (Lot Management, Distribution Core, Category Approval Workflows, Store Display Audit, Master Data Maintenance, Inquiry &amp; Support). Designed 3-database routing, serverless S3-to-PostgreSQL CSV ingestion via AWS Lambda, automated label printing via PrintNode API, and 40-month archival on AWS Glacier Deep Archive.</li>
+            <li><strong>Japanese Professional Sports Ticketing &amp; Fanclub Ecosystem (2025 – 2026 | Team: 3–5):</strong> Served as Team Lead for the secondary ticket resale platform and core backend engineer for multi-tenant ticketing and club fanclub portals serving tens of thousands of seasonal transactions. Integrated GMO PG payment gateway with secure callback handling, escrow trading flows, MinIO object storage, and pre-commit OpenAPI documentation (L5-Swagger).</li>
+            <li><strong>Legacy Batch Migration &amp; Retail POS Modernization (2024 – 2026 | Team: 5–10):</strong> Migrated mission-critical batch processing from legacy .NET/SQL Server to Laravel 11/MySQL with automated data reconciliation scripts. Contributed to an Oracle-backed POS renewal with 40+ React 19/TypeScript cashier screens, IndexedDB offline-first storage, and AG Grid high-volume search.</li>
+          </ul>
+          <div class="tech-line">Stack: PHP Laravel 11–12, Python Django 5.x/DRF, Vue 3, React 19, TypeScript, PostgreSQL, MySQL, Oracle, Redis, Docker, AWS (ECS, Lambda, RDS, S3, CodeBuild, Glacier, CloudWatch)</div>
+        </article>
+
+        <article class="role">
+          <div class="role-header">
+            <h3 class="role-title"><span class="role-company">Hybrid Technologies</span> — Team Lead &amp; PHP Mentor</h3>
+            <span class="role-meta">07/2022 – 06/2024 · Japan Market</span>
+          </div>
+          <ul>
+            <li><strong>Team Leadership &amp; Engineering Quality:</strong> Directed technical delivery across 5 Japanese client projects with teams ranging from 5 to 15 engineers; enforced static analysis and testing quality via PHPStan, PHPUnit, structured code reviews, and internal technical mentoring.</li>
+            <li><strong>Large-Scale Healthcare Gig Platform (Team: 15):</strong> Led the largest engineering team in the business unit, designing multi-criteria and geo-search job matching architecture powered by Elasticsearch, MySQL, and Redis on AWS.</li>
+            <li><strong>Real-Time Automotive Auction Marketplace (Team: 7):</strong> Architected real-time bidding workflows using Redis Pub/Sub, integrated third-party vehicle valuation and history APIs, and optimized catalog query/caching performance.</li>
+            <li><strong>Headless &amp; Compliance-Focused Platforms (Team: 5–8):</strong> Built decoupled Laravel APIs integrated with Next.js 13 App Router, rate limiting, Elasticsearch full-text search, and Japanese personal data protection controls across AWS and Sakura Cloud.</li>
+          </ul>
+          <div class="tech-line">Stack: PHP 7.x–8.x, Laravel 9–11, Next.js 13, Vue.js, MySQL, Elasticsearch, Redis, Docker, CircleCI, AWS, Sakura Cloud</div>
+        </article>
+
+        <article class="role">
+          <div class="role-header">
+            <h3 class="role-title"><span class="role-company">Tomosia</span> — Team Lead</h3>
+            <span class="role-meta">03/2019 – 06/2022 · Japan Market</span>
+          </div>
+          <ul>
+            <li><strong>Crypto Cashback Platform (Team: 4):</strong> Led backend architecture, ERD design, and direct technical communication with Japanese stakeholders using CakePHP, MySQL, Redis, and Node.js; set up CircleCI-to-AWS pipelines and maintained &gt;80% PHPUnit test coverage.</li>
+            <li><strong>Dental 3D Imaging Management System (Team: 3):</strong> Designed Laravel 9 backend schema, FFmpeg/Docker media workflows, and automated operational alerting via Telegram bots and MongoDB logs.</li>
+          </ul>
+          <div class="tech-line">Stack: PHP (Laravel 9, CakePHP), Node.js, MySQL, MongoDB, Redis, Docker, FFmpeg, CircleCI, AWS</div>
+        </article>
+
+        <article class="role">
+          <div class="role-header">
+            <h3 class="role-title"><span class="role-company">VietSoftware International</span> — Senior Software Engineer &amp; Team Leader</h3>
+            <span class="role-meta">01/2015 – 03/2019 · Japan Market</span>
+          </div>
+          <ul>
+            <li><strong>Japanese EdTech Learning Platform (Team: 10):</strong> Designed and built JWT-authenticated RESTful APIs, maintained &gt;80% PHPUnit coverage, bridged technical requirements directly with the Japan-side JPD team, and supported project planning and technical bidding.</li>
+          </ul>
+          <div class="tech-line">Stack: PHP (CodeIgniter, Laravel, CakePHP, Yii), AngularJS, MySQL, MongoDB, Elasticsearch, Redis, JWT, PHPUnit</div>
+        </article>
+      </section>
+
+      <section>
+        <h2>Earlier Experience &amp; Notable Highlights (2011 – 2014)</h2>
+        <ul class="compact-list">
+          <li><strong>Keypay.gov.vn — Vietnam Government Online Payment Gateway (Team Leader Back-End | Team: 6):</strong> Architected public-service payment processing backend on Oracle DB and Yii Framework, integrating national banking networks (Smartlink, Banknetvn) under government security standards with automated reconciliation reporting.</li>
+          <li><strong>PeaceSoft Solutions Corp (PHP Developer, 11/2011 – 12/2014):</strong> Built and operated high-traffic Vietnamese Internet platforms including <strong>Chodientu.vn</strong> (million-item e-commerce marketplace with Sphinx Search, Memcache, MongoDB), <strong>Playviet.net</strong> (multi-carrier game top-up gateway with transaction reconciliation and retry mechanisms), Saobang.vn, Popnet.vn, and Adnet.vn.</li>
+          <li><strong>International Commercial Systems:</strong> Delivered recurring subscription billing, solar energy management portals for Australian clients, and international coupon aggregation platforms.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Education &amp; Community Leadership</h2>
+        <ul class="compact-list">
+          <li><strong>Hanoi University of Industry</strong> — B.S. in Information Technology (2009 – 2013)</li>
+          <li><strong>AITI-Aptech</strong> — Higher Diploma in PHP &amp; MySQL, Distinction (2009 – 2011)</li>
+          <li><strong>Community Admin — Vietnam PHP Community</strong> (01/2012 – Present): 14+ years mentoring engineers, reviewing technical problems, and fostering software engineering knowledge sharing.</li>
+        </ul>
+      </section>
+    </div>
+
+    <!-- VIETNAMESE VERSION -->
+    <div data-lang="vi">
+      <section>
+        <h2>Tóm Tắt Chuyên Môn</h2>
+        <p class="summary">
+          Technical Lead &amp; Senior Software Engineer với <strong>hơn 14 năm kinh nghiệm</strong> thiết kế kiến trúc, phát triển sản phẩm và dẫn dắt đội ngũ kỹ thuật (<strong>3–15 kỹ sư</strong>) cho các hệ thống phần mềm doanh nghiệp tại <strong>thị trường Nhật Bản và Việt Nam</strong> (Retail ERP/POS, Ticketing đa tenant, Cổng thanh toán Chính phủ, Healthcare, Thương mại điện tử). Thế mạnh cốt lõi về hệ sinh thái <strong>PHP (Laravel, CakePHP, Yii)</strong>, mở rộng thành công sang <strong>Python (Django REST Framework)</strong>, <strong>Vue 3 / React / Next.js</strong> và hạ tầng <strong>AWS Cloud</strong>. Định hướng phát triển sâu vào vai trò <strong>Solution Architect / Engineering Manager</strong>.
+        </p>
+      </section>
+
+      <section>
+        <h2>Kỹ Năng Cốt Lõi</h2>
+        <div class="skills-grid">
+          <div class="skill-cat">Kiến trúc &amp; Hệ thống</div>
+          <div class="skill-val">System Design, Multi-Tenant Architecture, Multi-Database Routing, Legacy Migration, Offline-First POS (IndexedDB), Payment &amp; Escrow, JWT/RBAC, OpenAPI/Swagger</div>
+
+          <div class="skill-cat">Backend</div>
+          <div class="skill-val">PHP 7.x–8.x (Laravel 5–12, CakePHP, Yii/Yii2, CodeIgniter), Python (Django 5.x, Django REST Framework), Node.js</div>
+
+          <div class="skill-cat">Cơ sở dữ liệu &amp; Search</div>
+          <div class="skill-val">PostgreSQL, MySQL, MariaDB, Oracle, SQL Server, MongoDB, Redis (Caching, Pub/Sub), Memcache, Elasticsearch, Sphinx Search</div>
+
+          <div class="skill-cat">Cloud &amp; DevOps</div>
+          <div class="skill-val">AWS (ECS, RDS, S3, Lambda, CloudFront, SES, CloudWatch, Glacier Deep Archive, CodeBuild), Docker, Sakura Cloud, CI/CD (AWS CodeBuild, GitHub Actions, CircleCI, Bitbucket Pipelines)</div>
+
+          <div class="skill-cat">Frontend</div>
+          <div class="skill-val">Vue 3 (Vuetify, Pinia, Vite), React 19, TypeScript, Next.js, Tailwind CSS, MUI, AG Grid</div>
+
+          <div class="skill-cat">Quản trị Kỹ thuật</div>
+          <div class="skill-val">Code Review Governance, PHPStan, PHPUnit, Jest, Storybook, Mermaid/Draw.io, AI-Assisted Engineering (Claude, Gemini, GitHub Copilot)</div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Kinh Nghiệm Làm Việc</h2>
+
+        <article class="role">
+          <div class="role-header">
+            <h3 class="role-title"><span class="role-company">VTI Group</span> — PHP Leader / Technical Lead</h3>
+            <span class="role-meta">09/2024 – Hiện tại · Thị trường Nhật Bản</span>
+          </div>
+          <ul>
+            <li><strong>Quản trị kỹ thuật &amp; đa dự án:</strong> Dẫn dắt đội ngũ 3–10 kỹ sư triển khai song song 5+ dự án phần mềm doanh nghiệp Nhật Bản (Retail ERP, Bán vé thể thao, Sàn giao dịch thứ cấp, Chuỗi nhà thuốc, POS); thiết lập coding standards, quy trình code review và chuẩn hóa CI/CD trên AWS CodeBuild + ECS (blue-green deployment).</li>
+            <li><strong>Nền tảng ERP Phân phối &amp; Vận hành Chuỗi Siêu thị Nhật Bản (2026 – Hiện tại | Team: 4):</strong> Mở rộng sang Python/Django 5.x, DRF, PostgreSQL và Vue 3 để thiết kế và triển khai đồng bộ 8 domain modules (Quản lý Lot, Phân phối trung tâm, Phê duyệt danh mục đa cấp, Kiểm tra trưng bày, Master Data, Inquiry &amp; Support). Thiết kế multi-database routing (3 CSDL), pipeline import CSV từ S3 → PostgreSQL qua AWS Lambda, in tem nhãn tự động qua PrintNode API và lưu trữ dài hạn 40 tháng trên AWS Glacier Deep Archive.</li>
+            <li><strong>Hệ sinh thái Bán vé &amp; Fanclub Thể thao Chuyên nghiệp Nhật Bản (2025 – 2026 | Team: 3–5):</strong> Đảm nhiệm vai trò Team Lead hệ thống giao dịch vé thứ cấp (resale) và Backend chủ chốt cho nền tảng bán vé &amp; fanclub đa tenant phục vụ hàng chục nghìn giao dịch mỗi mùa giải. Tích hợp cổng thanh toán GMO PG (xử lý callback bảo mật), cơ chế escrow, lưu trữ MinIO và tự động sinh tài liệu OpenAPI (L5-Swagger).</li>
+            <li><strong>Chuyển đổi Hệ thống Legacy &amp; Đổi mới POS (2024 – 2026 | Team: 5–10):</strong> Migrate hệ thống batch từ .NET/SQL Server sang Laravel 11/MySQL kèm reconciliation script kiểm chứng toàn vẹn dữ liệu. Tham gia phát triển hệ thống POS trên Oracle DB với 40+ màn hình thu ngân React 19/TypeScript, lưu trữ offline bằng IndexedDB và tìm kiếm dữ liệu lớn qua AG Grid.</li>
+          </ul>
+          <div class="tech-line">Stack: PHP Laravel 11–12, Python Django 5.x/DRF, Vue 3, React 19, TypeScript, PostgreSQL, MySQL, Oracle, Redis, Docker, AWS (ECS, Lambda, RDS, S3, CodeBuild, Glacier, CloudWatch)</div>
+        </article>
+
+        <article class="role">
+          <div class="role-header">
+            <h3 class="role-title"><span class="role-company">Hybrid Technologies</span> — Team Lead &amp; Mentor PHP</h3>
+            <span class="role-meta">07/2022 – 06/2024 · Thị trường Nhật Bản</span>
+          </div>
+          <ul>
+            <li><strong>Dẫn dắt quy mô lớn:</strong> Quản lý kỹ thuật đồng thời 5 dự án Nhật Bản với quy mô 5–15 kỹ sư; đảm bảo chất lượng mã nguồn qua PHPStan, PHPUnit, code review và đào tạo kỹ thuật nội bộ.</li>
+            <li><strong>Nền tảng Việc làm Y tế Nhật Bản (Team: 15):</strong> Quản lý dự án quy mô lớn nhất tại đơn vị (15 kỹ sư); thiết kế kiến trúc tìm kiếm đa chiều &amp; geo-search với Elasticsearch kết hợp matching hồ sơ ứng viên.</li>
+            <li><strong>Sàn Giao dịch &amp; Đấu giá Ô tô Nhật Bản (Team: 7):</strong> Dẫn dắt phát triển hệ thống đấu giá real-time bằng Redis Pub/Sub, tích hợp third-party API định giá/lịch sử xe và tối ưu caching/query cho catalog lớn.</li>
+            <li><strong>Các Nền tảng Headless &amp; Bảo mật Dữ liệu Nhật Bản (Team: 5–8):</strong> Thiết kế kiến trúc headless API Laravel + Next.js 13 App Router, rate limiting, tìm kiếm full-text Elasticsearch, triển khai trên AWS &amp; Sakura Cloud đáp ứng yêu cầu bảo vệ dữ liệu cá nhân Nhật Bản.</li>
+          </ul>
+          <div class="tech-line">Stack: PHP 7.x–8.x, Laravel 9–11, Next.js 13, Vue.js, MySQL, Elasticsearch, Redis, Docker, CircleCI, AWS, Sakura Cloud</div>
+        </article>
+
+        <article class="role">
+          <div class="role-header">
+            <h3 class="role-title"><span class="role-company">Tomosia</span> — Team Lead</h3>
+            <span class="role-meta">03/2019 – 06/2022 · Thị trường Nhật Bản</span>
+          </div>
+          <ul>
+            <li><strong>Nền tảng Hoàn tiền Crypto (Team: 4):</strong> Dẫn dắt team làm việc trực tiếp với khách hàng Nhật, thiết kế ERD/kiến trúc hệ thống bằng CakePHP, MySQL, Redis, Node.js; thiết lập CI/CD CircleCI lên AWS và duy trì PHPUnit coverage &gt;80%.</li>
+            <li><strong>Hệ thống Quản lý &amp; Dựng ảnh 3D Nha khoa (Team: 3):</strong> Thiết kế CSDL Laravel 9, xử lý media qua FFmpeg/Docker và xây dựng hệ thống giám sát/cảnh báo tự động qua Telegram bot &amp; MongoDB logs.</li>
+          </ul>
+          <div class="tech-line">Stack: PHP (Laravel 9, CakePHP), Node.js, MySQL, MongoDB, Redis, Docker, FFmpeg, CircleCI, AWS</div>
+        </article>
+
+        <article class="role">
+          <div class="role-header">
+            <h3 class="role-title"><span class="role-company">VietSoftware International</span> — Senior Software Engineer &amp; Team Leader</h3>
+            <span class="role-meta">01/2015 – 03/2019 · Thị trường Nhật Bản</span>
+          </div>
+          <ul>
+            <li><strong>Nền tảng Học tiếng Anh Thị trường Nhật (Team: 10):</strong> Thiết kế và phát triển RESTful API xác thực JWT, duy trì PHPUnit coverage &gt;80%, làm cầu nối kỹ thuật trực tiếp với team JPD (Nhật Bản) và hỗ trợ lập kế hoạch/đấu thầu dự án.</li>
+          </ul>
+          <div class="tech-line">Stack: PHP (CodeIgniter, Laravel, CakePHP, Yii), AngularJS, MySQL, MongoDB, Elasticsearch, Redis, JWT, PHPUnit</div>
+        </article>
+      </section>
+
+      <section>
+        <h2>Kinh Nghiệm &amp; Dự Án Tiêu Biểu Giai Đoạn Đầu (2011 – 2014)</h2>
+        <ul class="compact-list">
+          <li><strong>Keypay.gov.vn — Cổng Thanh toán Trực tuyến Chính phủ Việt Nam (Team Leader Back-End | Team: 6):</strong> Thiết kế và phát triển backend thanh toán dịch vụ công trên Oracle Database &amp; Yii Framework, tích hợp mạng thanh toán quốc gia Smartlink &amp; Banknetvn đáp ứng chuẩn bảo mật Chính phủ kèm hệ thống đối soát báo cáo.</li>
+          <li><strong>PeaceSoft Solutions Corp (PHP Developer, 11/2011 – 12/2014):</strong> Phát triển và vận hành các sản phẩm Internet traffic cao tại Việt Nam: <strong>Chodientu.vn</strong> (sàn TMĐT hàng triệu sản phẩm với Sphinx Search, Memcache, MongoDB), <strong>Playviet.net</strong> (cổng nạp thẻ game đa nhà mạng, đối soát &amp; retry), Saobang.vn, Popnet.vn và Adnet.vn.</li>
+          <li><strong>Hệ thống Thương mại Quốc tế:</strong> Phát triển hệ thống subscription billing, quản lý năng lượng mặt trời cho khách hàng Úc và chuỗi nền tảng tổng hợp mã giảm giá quốc tế.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Học Vấn &amp; Đóng Góp Cộng Đồng</h2>
+        <ul class="compact-list">
+          <li><strong>Đại học Công nghiệp Hà Nội</strong> — Kỹ sư Công nghệ Thông tin (2009 – 2013)</li>
+          <li><strong>AITI-Aptech</strong> — Chứng chỉ PHP &amp; MySQL loại Giỏi (2009 – 2011)</li>
+          <li><strong>Admin Cộng đồng PHP Việt Nam</strong> (01/2012 – Hiện tại): Hơn 14 năm quản trị cộng đồng, hỗ trợ kỹ thuật, chia sẻ kiến trúc và kết nối cơ hội nghề nghiệp.</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      const normalized = lang === 'vi' ? 'vi' : 'en';
+      document.documentElement.lang = normalized;
+      document.getElementById('btn-en').classList.toggle('active', normalized === 'en');
+      document.getElementById('btn-vi').classList.toggle('active', normalized === 'vi');
+      try { localStorage.setItem('cv_lang', normalized); } catch (e) {}
+    }
+
+    function revealEmail() {
+      const u = ['levanchien', 'it'].join('.');
+      const d = ['gmail', 'com'].join('.');
+      const addr = u + '@' + d;
+      const btn = document.getElementById('email-btn');
+      const link = document.createElement('a');
+      link.href = 'mailto:' + addr;
+      link.textContent = addr;
+      btn.replaceWith(link);
+    }
+
+    (function initLang() {
+      const params = new URLSearchParams(window.location.search);
+      const q = params.get('lang');
+      if (q === 'vi' || q === 'en') {
+        setLang(q);
+        return;
+      }
+      try {
+        const saved = localStorage.getItem('cv_lang');
+        if (saved === 'vi' || saved === 'en') setLang(saved);
+      } catch (e) {}
+    })();
+  </script>
+</body>
+</html>
