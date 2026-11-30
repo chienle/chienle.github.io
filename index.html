@@ -266,6 +266,15 @@
       margin-bottom: 0;
     }
 
+    li ul {
+      margin: 5px 0 2px;
+      padding-left: 18px;
+    }
+
+    li ul li {
+      margin-bottom: 4px;
+    }
+
     .tech-line {
       margin-top: 6px;
       font-size: 12.8px;
@@ -383,22 +392,22 @@
         <h2>Core Competencies &amp; Technical Skills</h2>
         <div class="skills-grid">
           <div class="skill-cat">Architecture &amp; Systems</div>
-          <div class="skill-val">System Design, Multi-Tenant Architecture, Multi-Database Routing, Legacy Migration, Offline-First POS (IndexedDB), Payment &amp; Escrow Flows, JWT/RBAC, OpenAPI/Swagger</div>
+          <div class="skill-val">System Design, Multi-Tenant Architecture, Multi-Database Routing, Cross-Service SSO (Private Broker), Serverless ETL &amp; Stream Processing, Legacy Migration, Offline-First POS (IndexedDB), Payment &amp; Escrow Flows, JWT/RBAC, OpenAPI/Swagger</div>
 
           <div class="skill-cat">Backend</div>
-          <div class="skill-val">PHP 7.x–8.x (Laravel 5–12, CakePHP, Yii/Yii2, CodeIgniter), Python (Django 5.x, Django REST Framework), Node.js</div>
+          <div class="skill-val">PHP 7.x–8.x (Laravel 5–12, CakePHP, Yii/Yii2, CodeIgniter), Python 3.12 (Django 5.x, Django REST Framework), Node.js</div>
 
           <div class="skill-cat">Data, Cache &amp; Search</div>
           <div class="skill-val">PostgreSQL, MySQL, MariaDB, Oracle, SQL Server, MongoDB, Redis (Caching &amp; Pub/Sub), Memcache, Elasticsearch, Sphinx Search</div>
 
           <div class="skill-cat">Cloud &amp; DevOps</div>
-          <div class="skill-val">AWS (ECS, RDS, S3, Lambda, CloudFront, SES, CloudWatch, Glacier Deep Archive, CodeBuild), Docker, Sakura Cloud, CI/CD (AWS CodeBuild, GitHub Actions, CircleCI, Bitbucket Pipelines)</div>
+          <div class="skill-val">AWS (ECS, RDS, S3, Lambda, Glue 5.0, SAM / CloudFormation, CloudFront, SES, CloudWatch, Glacier Deep Archive, CodePipeline, CodeBuild), Docker, Sakura Cloud, CI/CD (AWS CodePipeline/CodeBuild, GitHub Actions, CircleCI, Bitbucket Pipelines)</div>
 
           <div class="skill-cat">Frontend</div>
-          <div class="skill-val">Vue 3 (Vuetify, Pinia, Vite), React 19, TypeScript, Next.js, Tailwind CSS, MUI, AG Grid</div>
+          <div class="skill-val">Vue 3 (Vuetify, Pinia, Vuex, Vite, Webpack), React 19, TypeScript, Next.js, Tailwind CSS, MUI, AG Grid</div>
 
           <div class="skill-cat">Engineering Practices</div>
-          <div class="skill-val">Code Review Governance, PHPStan, PHPUnit, Jest, Storybook, Mermaid/Draw.io, AI-Assisted Engineering (Claude, Gemini, GitHub Copilot)</div>
+          <div class="skill-val">Code Review Governance, PHPStan, PHPUnit, Jest, Playwright E2E, Storybook, Mermaid/Draw.io, AI-Assisted Engineering (Claude, Gemini, GitHub Copilot)</div>
         </div>
       </section>
 
@@ -412,11 +421,17 @@
           </div>
           <ul>
             <li><strong>Multi-Project Technical Leadership:</strong> Led 3–10 engineers across 5+ concurrent Japanese enterprise engagements (Retail ERP, Sports Ticketing, Secondary Resale, Pharmacy, POS); defined coding standards, code review gates, and AWS CI/CD pipelines (CodeBuild + ECS blue-green deployment).</li>
-            <li><strong>Enterprise Retail Distribution &amp; Operations Platform (2026 – Present | Team: 4):</strong> Expanded into Python/Django 5.x, DRF, PostgreSQL, and Vue 3 to architect and deliver 8 core domain modules (Lot Management, Distribution Core, Category Approval Workflows, Store Display Audit, Master Data Maintenance, Inquiry &amp; Support). Designed 3-database routing, serverless S3-to-PostgreSQL CSV ingestion via AWS Lambda, automated label printing via PrintNode API, and 40-month archival on AWS Glacier Deep Archive.</li>
+            <li><strong>Enterprise Retail Distribution Portal (2026 – Present | Team: 4):</strong> Expanded into <strong>Python 3.12 / Django 5.x / DRF, PostgreSQL, Vue 3, and AWS</strong> to architect and deliver a unified Japanese supermarket retail portal spanning 10+ microservices and subdomains:
+              <ul>
+                <li><em>Core &amp; Merchandising Subdomains:</em> Distribution Core (product &amp; vendor lifecycle), <strong>Vendor Estimation &amp; Negotiation</strong> (proposals, JAN validation, Excel/S3 processing, 3 PostgreSQL connections with parameterized raw SQL), Category Approval, Display Check, Product Master Maintenance, Internal Operations, Inquiry &amp; Support — unified via Vue 3 Portal (Vite/Pinia &amp; Webpack/Vuex, Vuetify, Tailwind CSS), <strong>Private Broker SSO</strong>, JWT RBAC, and Playwright E2E tests.</li>
+                <li><em>Store Data Analytics (Real-Time SPH) &amp; Lot Management:</em> Built real-time Sales Per Hour (SPH) analytics dashboard backed by 2 <strong>AWS Lambda VPC Stream Processors</strong> (POS sales &amp; workforce hours from S3 Data Lake → PostgreSQL with financial <code>Decimal</code>/<code>NUMERIC</code> precision and JST timezone); delivered Lot Management with 3-database routing, automated label printing via <strong>PrintNode API</strong>, and 40-month archival on <strong>AWS Glacier Deep Archive</strong>.</li>
+                <li><em>Centralized Serverless Batch &amp; ETL Platform:</em> Standardized scheduled ETL and background jobs using <strong>AWS Glue 5.0</strong>, <strong>AWS Lambda</strong> with shared Python layers, Infrastructure-as-Code via <strong>AWS SAM / CloudFormation</strong> (<code>jobs.yaml</code> → <code>template.yaml</code>), and multi-environment CI/CD on <strong>AWS CodePipeline &amp; CodeBuild</strong>.</li>
+              </ul>
+            </li>
             <li><strong>Japanese Professional Sports Ticketing &amp; Fanclub Ecosystem (2025 – 2026 | Team: 3–5):</strong> Served as Team Lead for the secondary ticket resale platform and core backend engineer for multi-tenant ticketing and club fanclub portals serving tens of thousands of seasonal transactions. Integrated GMO PG payment gateway with secure callback handling, escrow trading flows, MinIO object storage, and pre-commit OpenAPI documentation (L5-Swagger).</li>
             <li><strong>Legacy Batch Migration &amp; Retail POS Modernization (2024 – 2026 | Team: 5–10):</strong> Migrated mission-critical batch processing from legacy .NET/SQL Server to Laravel 11/MySQL with automated data reconciliation scripts. Contributed to an Oracle-backed POS renewal with 40+ React 19/TypeScript cashier screens, IndexedDB offline-first storage, and AG Grid high-volume search.</li>
           </ul>
-          <div class="tech-line">Stack: PHP Laravel 11–12, Python Django 5.x/DRF, Vue 3, React 19, TypeScript, PostgreSQL, MySQL, Oracle, Redis, Docker, AWS (ECS, Lambda, RDS, S3, CodeBuild, Glacier, CloudWatch)</div>
+          <div class="tech-line">Stack: PHP Laravel 11–12, Python 3.12 / Django 5.x / DRF, Vue 3 (Pinia/Vuex, Vuetify, Vite), React 19, TypeScript, PostgreSQL, MySQL, Oracle, Redis, Docker, Playwright, AWS (ECS, Lambda, Glue 5.0, SAM/CloudFormation, RDS, S3, CodePipeline, CodeBuild, Glacier, CloudWatch), PrintNode</div>
         </article>
 
         <article class="role">
@@ -489,22 +504,22 @@
         <h2>Kỹ Năng Cốt Lõi</h2>
         <div class="skills-grid">
           <div class="skill-cat">Kiến trúc &amp; Hệ thống</div>
-          <div class="skill-val">System Design, Multi-Tenant Architecture, Multi-Database Routing, Legacy Migration, Offline-First POS (IndexedDB), Payment &amp; Escrow, JWT/RBAC, OpenAPI/Swagger</div>
+          <div class="skill-val">System Design, Multi-Tenant Architecture, Multi-Database Routing, Cross-Service SSO (Private Broker), Serverless ETL &amp; Stream Processing, Legacy Migration, Offline-First POS (IndexedDB), Payment &amp; Escrow, JWT/RBAC, OpenAPI/Swagger</div>
 
           <div class="skill-cat">Backend</div>
-          <div class="skill-val">PHP 7.x–8.x (Laravel 5–12, CakePHP, Yii/Yii2, CodeIgniter), Python (Django 5.x, Django REST Framework), Node.js</div>
+          <div class="skill-val">PHP 7.x–8.x (Laravel 5–12, CakePHP, Yii/Yii2, CodeIgniter), Python 3.12 (Django 5.x, Django REST Framework), Node.js</div>
 
           <div class="skill-cat">Cơ sở dữ liệu &amp; Search</div>
           <div class="skill-val">PostgreSQL, MySQL, MariaDB, Oracle, SQL Server, MongoDB, Redis (Caching, Pub/Sub), Memcache, Elasticsearch, Sphinx Search</div>
 
           <div class="skill-cat">Cloud &amp; DevOps</div>
-          <div class="skill-val">AWS (ECS, RDS, S3, Lambda, CloudFront, SES, CloudWatch, Glacier Deep Archive, CodeBuild), Docker, Sakura Cloud, CI/CD (AWS CodeBuild, GitHub Actions, CircleCI, Bitbucket Pipelines)</div>
+          <div class="skill-val">AWS (ECS, RDS, S3, Lambda, Glue 5.0, SAM / CloudFormation, CloudFront, SES, CloudWatch, Glacier Deep Archive, CodePipeline, CodeBuild), Docker, Sakura Cloud, CI/CD (AWS CodePipeline/CodeBuild, GitHub Actions, CircleCI, Bitbucket Pipelines)</div>
 
           <div class="skill-cat">Frontend</div>
-          <div class="skill-val">Vue 3 (Vuetify, Pinia, Vite), React 19, TypeScript, Next.js, Tailwind CSS, MUI, AG Grid</div>
+          <div class="skill-val">Vue 3 (Vuetify, Pinia, Vuex, Vite, Webpack), React 19, TypeScript, Next.js, Tailwind CSS, MUI, AG Grid</div>
 
           <div class="skill-cat">Quản trị Kỹ thuật</div>
-          <div class="skill-val">Code Review Governance, PHPStan, PHPUnit, Jest, Storybook, Mermaid/Draw.io, AI-Assisted Engineering (Claude, Gemini, GitHub Copilot)</div>
+          <div class="skill-val">Code Review Governance, PHPStan, PHPUnit, Jest, Playwright E2E, Storybook, Mermaid/Draw.io, AI-Assisted Engineering (Claude, Gemini, GitHub Copilot)</div>
         </div>
       </section>
 
@@ -518,11 +533,17 @@
           </div>
           <ul>
             <li><strong>Quản trị kỹ thuật &amp; đa dự án:</strong> Dẫn dắt đội ngũ 3–10 kỹ sư triển khai song song 5+ dự án phần mềm doanh nghiệp Nhật Bản (Retail ERP, Bán vé thể thao, Sàn giao dịch thứ cấp, Chuỗi nhà thuốc, POS); thiết lập coding standards, quy trình code review và chuẩn hóa CI/CD trên AWS CodeBuild + ECS (blue-green deployment).</li>
-            <li><strong>Nền tảng ERP Phân phối &amp; Vận hành Chuỗi Siêu thị Nhật Bản (2026 – Hiện tại | Team: 4):</strong> Mở rộng sang Python/Django 5.x, DRF, PostgreSQL và Vue 3 để thiết kế và triển khai đồng bộ 8 domain modules (Quản lý Lot, Phân phối trung tâm, Phê duyệt danh mục đa cấp, Kiểm tra trưng bày, Master Data, Inquiry &amp; Support). Thiết kế multi-database routing (3 CSDL), pipeline import CSV từ S3 → PostgreSQL qua AWS Lambda, in tem nhãn tự động qua PrintNode API và lưu trữ dài hạn 40 tháng trên AWS Glacier Deep Archive.</li>
+            <li><strong>Nền tảng Phân phối &amp; Vận hành Chuỗi Siêu thị Nhật Bản (2026 – Hiện tại | Team: 4):</strong> Mở rộng sang <strong>Python 3.12 / Django 5.x / DRF, PostgreSQL, Vue 3 và AWS</strong> để thiết kế, triển khai cổng vận hành bán lẻ hợp nhất gồm 10+ microservices &amp; subdomains:
+              <ul>
+                <li><em>Các phân hệ Core &amp; Nghiệp vụ hàng hóa:</em> Phân phối trung tâm (Distribution Core), <strong>Vendor Estimation &amp; Negotiation</strong> (báo giá/đàm phán nhà cung cấp, kiểm tra mã JAN, xử lý Excel/S3, 3 kết nối PostgreSQL với parameterized raw SQL), Phê duyệt danh mục đa cấp, Kiểm tra trưng bày, Bảo trì Master Data, Quy trình nội bộ, Inquiry &amp; Support — hợp nhất trên Vue 3 Portal (Vite/Pinia &amp; Webpack/Vuex, Vuetify, Tailwind CSS), <strong>Private Broker SSO</strong>, JWT RBAC và kiểm thử tự động Playwright E2E.</li>
+                <li><em>Store Data Analytics (SPH thời gian thực) &amp; Lot Management:</em> Xây dựng dashboard phân tích doanh thu/giờ công (SPH) với 2 <strong>AWS Lambda VPC Stream Processors</strong> (dữ liệu POS &amp; giờ công chấm công từ S3 Data Lake → PostgreSQL chuẩn <code>Decimal</code>/<code>NUMERIC</code> và múi giờ JST); triển khai Lot Management dùng multi-DB routing (3 CSDL), in tem nhãn tự động qua <strong>PrintNode API</strong> và lưu trữ 40 tháng trên <strong>AWS Glacier Deep Archive</strong>.</li>
+                <li><em>Nền tảng Serverless Batch &amp; ETL tập trung:</em> Chuẩn hóa toàn bộ batch/ETL định kỳ bằng <strong>AWS Glue 5.0</strong>, <strong>AWS Lambda</strong> dùng Shared Python Layer, quản trị hạ tầng bằng mã nguồn (IaC) với <strong>AWS SAM / CloudFormation</strong> (<code>jobs.yaml</code> → <code>template.yaml</code>) và CI/CD đa môi trường qua <strong>AWS CodePipeline &amp; CodeBuild</strong>.</li>
+              </ul>
+            </li>
             <li><strong>Hệ sinh thái Bán vé &amp; Fanclub Thể thao Chuyên nghiệp Nhật Bản (2025 – 2026 | Team: 3–5):</strong> Đảm nhiệm vai trò Team Lead hệ thống giao dịch vé thứ cấp (resale) và Backend chủ chốt cho nền tảng bán vé &amp; fanclub đa tenant phục vụ hàng chục nghìn giao dịch mỗi mùa giải. Tích hợp cổng thanh toán GMO PG (xử lý callback bảo mật), cơ chế escrow, lưu trữ MinIO và tự động sinh tài liệu OpenAPI (L5-Swagger).</li>
             <li><strong>Chuyển đổi Hệ thống Legacy &amp; Đổi mới POS (2024 – 2026 | Team: 5–10):</strong> Migrate hệ thống batch từ .NET/SQL Server sang Laravel 11/MySQL kèm reconciliation script kiểm chứng toàn vẹn dữ liệu. Tham gia phát triển hệ thống POS trên Oracle DB với 40+ màn hình thu ngân React 19/TypeScript, lưu trữ offline bằng IndexedDB và tìm kiếm dữ liệu lớn qua AG Grid.</li>
           </ul>
-          <div class="tech-line">Stack: PHP Laravel 11–12, Python Django 5.x/DRF, Vue 3, React 19, TypeScript, PostgreSQL, MySQL, Oracle, Redis, Docker, AWS (ECS, Lambda, RDS, S3, CodeBuild, Glacier, CloudWatch)</div>
+          <div class="tech-line">Stack: PHP Laravel 11–12, Python 3.12 / Django 5.x / DRF, Vue 3 (Pinia/Vuex, Vuetify, Vite), React 19, TypeScript, PostgreSQL, MySQL, Oracle, Redis, Docker, Playwright, AWS (ECS, Lambda, Glue 5.0, SAM/CloudFormation, RDS, S3, CodePipeline, CodeBuild, Glacier, CloudWatch), PrintNode</div>
         </article>
 
         <article class="role">
