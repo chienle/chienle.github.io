@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Le Van Chien — Technical Lead &amp; Solution Architect</title>
-  <meta name="description" content="Technical Lead &amp; Solution Architect with 14+ years of experience building scalable PHP, Python/Django, and AWS cloud systems for Japanese and Vietnamese enterprise markets.">
-  <meta property="og:title" content="Le Van Chien — Technical Lead &amp; Solution Architect">
-  <meta property="og:description" content="14+ years in Backend Architecture, Multi-Tenant Systems, Retail ERP/POS, Payment Gateways, and AWS Cloud Engineering.">
+  <title>Le Van Chien — Technical Lead, Backend &amp; AWS</title>
+  <meta name="description" content="Technical Lead with 14+ years of experience building scalable PHP, Python/Django, and AWS cloud systems for Japanese and Vietnamese enterprise markets.">
+  <meta property="og:title" content="Le Van Chien — Technical Lead, Backend &amp; AWS">
+  <meta property="og:description" content="14+ years in Backend Architecture, Multi-Tenant Systems, Payment Integration, and AWS Cloud Engineering.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://chienle.github.io/">
   <style>
@@ -334,8 +334,14 @@
         color: var(--ink) !important;
         border-bottom: none !important;
       }
-      .role, section {
+      h2, .role-header {
+        break-after: avoid-page;
+      }
+      .role-header, .role:not(:first-of-type), li, .tech-line, .skill-cat, .skill-val {
         break-inside: avoid-page;
+      }
+      li:has(ul) {
+        break-inside: auto;
       }
     }
   </style>
@@ -343,15 +349,15 @@
 <body>
   <div class="toolbar">
     <span class="toolbar-note">
-      <span data-lang="en">Public Portfolio CV · Client-NDA Safe</span>
-      <span data-lang="vi">Hồ sơ công khai trên GitHub Pages · Đã ẩn danh NDA khách hàng</span>
+      <span data-lang="en">Public Portfolio CV</span>
+      <span data-lang="vi">Hồ sơ công khai</span>
     </span>
     <div class="toolbar-actions">
       <div class="lang-switch" role="group" aria-label="Language switcher">
         <button type="button" id="btn-en" class="active" onclick="setLang('en')">EN</button>
         <button type="button" id="btn-vi" onclick="setLang('vi')">VI</button>
       </div>
-      <button type="button" class="btn btn-primary" onclick="window.print()">
+      <button type="button" class="btn btn-primary" onclick="revealEmail(); window.print()">
         <span data-lang="en">Print / Save PDF</span>
         <span data-lang="vi">In / Lưu PDF</span>
       </button>
@@ -364,7 +370,7 @@
         <span data-lang="en">Le Van Chien</span>
         <span data-lang="vi">Lê Văn Chiến</span>
       </h1>
-      <p class="headline">Technical Lead &amp; Solution Architect — Backend, Multi-Tenant &amp; AWS Cloud Systems</p>
+      <p class="headline">Technical Lead | Backend &amp; AWS Architecture for Japanese Enterprise Systems</p>
       <div class="contact-row">
         <span>Hanoi, Vietnam</span>
         <span>·</span>
@@ -384,7 +390,7 @@
       <section>
         <h2>Professional Summary</h2>
         <p class="summary">
-          Technical Lead and Senior Software Engineer with <strong>14+ years of experience</strong> architecting, delivering, and scaling enterprise web platforms across the <strong>Japanese and Vietnamese markets</strong> (Retail ERP/POS, Multi-Tenant Ticketing, Government Payment Gateway, Healthcare, E-commerce). Deep expertise in the <strong>PHP ecosystem (Laravel, CakePHP, Yii)</strong>, successfully expanded into <strong>Python (Django REST Framework)</strong>, modern frontend frameworks (<strong>Vue 3, React, Next.js</strong>), and <strong>AWS Cloud infrastructure</strong>. Proven track record leading teams of <strong>3–15 engineers</strong> across concurrent projects, focusing on Solution Architecture and Engineering Leadership.
+          Technical Lead and Senior Software Engineer with <strong>14+ years of experience</strong> architecting, delivering, and scaling enterprise web platforms across the <strong>Japanese and Vietnamese markets</strong> (Retail, Ticketing, Payments, Healthcare, E-commerce). Deep expertise in the <strong>PHP ecosystem (Laravel, CakePHP, Yii)</strong>, successfully expanded into <strong>Python (Django REST Framework)</strong>, modern frontend frameworks (<strong>Vue 3, React, Next.js</strong>), and <strong>AWS Cloud infrastructure</strong>. Proven track record leading teams of <strong>3–15 engineers</strong> across Japanese client projects. Career focus: Solution Architecture and Engineering Leadership.
         </p>
       </section>
 
@@ -392,16 +398,16 @@
         <h2>Core Competencies &amp; Technical Skills</h2>
         <div class="skills-grid">
           <div class="skill-cat">Architecture &amp; Systems</div>
-          <div class="skill-val">System Design, Multi-Tenant Architecture, Multi-Database Routing, Cross-Service SSO (Private Broker), Serverless ETL &amp; Stream Processing, Legacy Migration, Offline-First POS (IndexedDB), Payment &amp; Escrow Flows, JWT/RBAC, OpenAPI/Swagger</div>
+          <div class="skill-val">System Design, Multi-Tenant Architecture, Multi-Database Routing, Cross-Service SSO, Serverless ETL &amp; Event-Driven Processing, Legacy Migration, Offline-First Web Apps (IndexedDB), Payment &amp; Escrow Flows, JWT/RBAC, OpenAPI/Swagger</div>
 
           <div class="skill-cat">Backend</div>
           <div class="skill-val">PHP 7.x–8.x (Laravel 5–12, CakePHP, Yii/Yii2, CodeIgniter), Python 3.12 (Django 5.x, Django REST Framework), Node.js</div>
 
           <div class="skill-cat">Data, Cache &amp; Search</div>
-          <div class="skill-val">PostgreSQL, MySQL, MariaDB, Oracle, SQL Server, MongoDB, Redis (Caching &amp; Pub/Sub), Memcache, Elasticsearch, Sphinx Search</div>
+          <div class="skill-val">PostgreSQL, MySQL, Oracle, SQL Server, MongoDB, Redis (Caching &amp; Pub/Sub), Memcache, Elasticsearch, Sphinx Search</div>
 
           <div class="skill-cat">Cloud &amp; DevOps</div>
-          <div class="skill-val">AWS (ECS, RDS, S3, Lambda, Glue 5.0, SAM / CloudFormation, CloudFront, SES, CloudWatch, Glacier Deep Archive, CodePipeline, CodeBuild), Docker, Sakura Cloud, CI/CD (AWS CodePipeline/CodeBuild, GitHub Actions, CircleCI, Bitbucket Pipelines)</div>
+          <div class="skill-val">AWS (ECS, RDS, S3, Lambda, Glue 5.0, SAM / CloudFormation, CloudFront, SES, CloudWatch, Glacier Deep Archive, CodePipeline, CodeBuild), Docker, Sakura Cloud, CI/CD (AWS CodePipeline/CodeBuild, GitHub Actions, CircleCI)</div>
 
           <div class="skill-cat">Frontend</div>
           <div class="skill-val">Vue 3 (Vuetify, Pinia, Vuex, Vite, Webpack), React 19, TypeScript, Next.js, Tailwind CSS, MUI, AG Grid</div>
@@ -416,22 +422,17 @@
 
         <article class="role">
           <div class="role-header">
-            <h3 class="role-title"><span class="role-company">VTI Group</span> — PHP Leader / Technical Lead</h3>
+            <h3 class="role-title"><span class="role-company">VTI Group</span> — Developer, Project Role: PHP Leader / Technical Lead</h3>
             <span class="role-meta">09/2024 – Present · Japan Market</span>
           </div>
           <ul>
-            <li><strong>Multi-Project Technical Leadership:</strong> Led 3–10 engineers across 5+ concurrent Japanese enterprise engagements (Retail ERP, Sports Ticketing, Secondary Resale, Pharmacy, POS); defined coding standards, code review gates, and AWS CI/CD pipelines (CodeBuild + ECS blue-green deployment).</li>
-            <li><strong>Enterprise Retail Distribution Portal (2026 – Present | Team: 4):</strong> Expanded into <strong>Python 3.12 / Django 5.x / DRF, PostgreSQL, Vue 3, and AWS</strong> to architect and deliver a unified Japanese supermarket retail portal spanning 10+ microservices and subdomains:
-              <ul>
-                <li><em>Core &amp; Merchandising Subdomains:</em> Distribution Core (product &amp; vendor lifecycle), <strong>Vendor Estimation &amp; Negotiation</strong> (proposals, JAN validation, Excel/S3 processing, 3 PostgreSQL connections), Category Approval, Display Check, Product Master Maintenance, Internal Operations, Inquiry &amp; Support — unified via Vue 3 Portal (Vite/Pinia &amp; Webpack/Vuex, Vuetify, Tailwind CSS), <strong>Private Broker SSO</strong>, JWT RBAC, and Playwright E2E tests.</li>
-                <li><em>Store Data Analytics (Real-Time SPH) &amp; Lot Management:</em> Built real-time Sales Per Hour (SPH) analytics dashboard backed by 2 <strong>AWS Lambda VPC Stream Processors</strong> (ingesting POS sales &amp; workforce hours from S3 Data Lake → PostgreSQL); delivered Lot Management with 3-database routing, automated label printing via <strong>PrintNode API</strong>, and 40-month archival on <strong>AWS Glacier Deep Archive</strong>.</li>
-                <li><em>Centralized Serverless Batch &amp; ETL Platform:</em> Standardized scheduled ETL and background jobs using <strong>AWS Glue 5.0</strong>, <strong>AWS Lambda</strong> with shared Python layers, Infrastructure-as-Code via <strong>AWS SAM / CloudFormation</strong>, and multi-environment CI/CD on <strong>AWS CodePipeline &amp; CodeBuild</strong>.</li>
-              </ul>
-            </li>
-            <li><strong>Japanese Professional Sports Ticketing &amp; Fanclub Ecosystem (2025 – 2026 | Team: 3–5):</strong> Served as Team Lead for the secondary ticket resale platform and core backend engineer for multi-tenant ticketing and club fanclub portals serving tens of thousands of seasonal transactions. Integrated GMO PG payment gateway with secure callback handling, escrow trading flows, MinIO object storage, and pre-commit OpenAPI documentation (L5-Swagger).</li>
-            <li><strong>Legacy Batch Migration &amp; Retail POS Modernization (2024 – 2026 | Team: 5–10):</strong> Migrated mission-critical batch processing from legacy .NET/SQL Server to Laravel 11/MySQL with automated data reconciliation scripts. Contributed to an Oracle-backed POS renewal with 40+ React 19/TypeScript cashier screens, IndexedDB offline-first storage, and AG Grid high-volume search.</li>
+            <li><strong>Technical Leadership:</strong> Led teams of 3–10 engineers across concurrent enterprise projects for the Japanese market; defined coding standards, code review gates, and AWS CI/CD pipelines with ECS blue-green deployment.</li>
+            <li><strong>Backend &amp; Architecture:</strong> Designed and built multi-service backends with <strong>Python (Django / DRF)</strong> and <strong>PHP (Laravel)</strong>, covering multi-tenant design, multi-database routing, cross-service SSO, JWT RBAC, and OpenAPI documentation.</li>
+            <li><strong>Cloud &amp; Serverless:</strong> Built event-driven processing and centralized batch/ETL on <strong>AWS Lambda</strong> and <strong>AWS Glue 5.0</strong>, with Infrastructure-as-Code via <strong>AWS SAM / CloudFormation</strong>, multi-environment CI/CD on CodePipeline and CodeBuild, and long-term archival on S3 Glacier Deep Archive.</li>
+            <li><strong>Payments &amp; Transactions:</strong> Integrated payment gateways with secure callback handling and implemented escrow transaction flows.</li>
+            <li><strong>Legacy Migration &amp; Frontend:</strong> Migrated batch processing from .NET/SQL Server to Laravel/MySQL with automated data reconciliation; contributed to React 19/TypeScript interfaces with offline-first storage (IndexedDB) and high-volume data grids, and to Vue 3 applications covered by Playwright E2E tests.</li>
           </ul>
-          <div class="tech-line">Stack: PHP Laravel 11–12, Python 3.12 / Django 5.x / DRF, Vue 3 (Pinia/Vuex, Vuetify, Vite), React 19, TypeScript, PostgreSQL, MySQL, Oracle, Redis, Docker, Playwright, AWS (ECS, Lambda, Glue 5.0, SAM/CloudFormation, RDS, S3, CodePipeline, CodeBuild, Glacier, CloudWatch), PrintNode</div>
+          <div class="tech-line">Stack: PHP Laravel 11–12, Python 3.12 / Django 5.x / DRF, Vue 3 (Pinia/Vuex, Vuetify, Vite, Webpack), Tailwind CSS, React 19, TypeScript, MUI, AG Grid, Storybook, Jest, PostgreSQL, MySQL, Oracle, Redis, Docker, Playwright, AWS (ECS, Lambda, Glue 5.0, SAM/CloudFormation, RDS, S3, CodePipeline, CodeBuild, Glacier, CloudWatch, CloudFront, SES)</div>
         </article>
 
         <article class="role">
@@ -440,10 +441,10 @@
             <span class="role-meta">07/2022 – 06/2024 · Japan Market</span>
           </div>
           <ul>
-            <li><strong>Team Leadership &amp; Engineering Quality:</strong> Directed technical delivery across 5 Japanese client projects with teams ranging from 5 to 15 engineers; enforced static analysis and testing quality via PHPStan, PHPUnit, structured code reviews, and internal technical mentoring.</li>
-            <li><strong>Large-Scale Healthcare Gig Platform (Team: 15):</strong> Led the largest engineering team in the business unit, designing multi-criteria and geo-search job matching architecture powered by Elasticsearch, MySQL, and Redis on AWS.</li>
-            <li><strong>Real-Time Automotive Auction Marketplace (Team: 7):</strong> Architected real-time bidding workflows using Redis Pub/Sub, integrated third-party vehicle valuation and history APIs, and optimized catalog query/caching performance.</li>
-            <li><strong>Headless &amp; Compliance-Focused Platforms (Team: 5–8):</strong> Built decoupled Laravel APIs integrated with Next.js 13 App Router, rate limiting, Elasticsearch full-text search, and Japanese personal data protection controls across AWS and Sakura Cloud.</li>
+            <li><strong>Team Leadership &amp; Engineering Quality:</strong> Directed technical delivery across 5 projects for the Japanese market with teams ranging from 5 to 15 engineers; enforced quality via PHPStan, PHPUnit, structured code reviews, and internal technical mentoring.</li>
+            <li><strong>Search &amp; Matching:</strong> Designed multi-criteria search, geo-search, and matching architecture powered by Elasticsearch, MySQL, and Redis on AWS.</li>
+            <li><strong>Real-Time Processing:</strong> Architected real-time workflows using Redis Pub/Sub, integrated third-party APIs, and optimized query and caching performance.</li>
+            <li><strong>Headless Architecture &amp; Data Protection:</strong> Built decoupled Laravel APIs with Next.js 13 App Router, rate limiting, full-text search, and Japanese personal data protection controls across AWS and Sakura Cloud.</li>
           </ul>
           <div class="tech-line">Stack: PHP 7.x–8.x, Laravel 9–11, Next.js 13, Vue.js, MySQL, Elasticsearch, Redis, Docker, CircleCI, AWS, Sakura Cloud</div>
         </article>
@@ -454,10 +455,10 @@
             <span class="role-meta">03/2019 – 06/2022 · Japan Market</span>
           </div>
           <ul>
-            <li><strong>Crypto Cashback Platform (Team: 4):</strong> Led backend architecture, ERD design, and direct technical communication with Japanese stakeholders using CakePHP, MySQL, Redis, and Node.js; set up CircleCI-to-AWS pipelines and maintained &gt;80% PHPUnit test coverage.</li>
-            <li><strong>Dental 3D Imaging Management System (Team: 3):</strong> Designed Laravel 9 backend schema, FFmpeg/Docker media workflows, and automated operational alerting via Telegram bots and MongoDB logs.</li>
+            <li><strong>Backend Leadership:</strong> Led backend architecture, ERD design, and direct technical communication with Japanese stakeholders using CakePHP, MySQL, Redis, and Node.js; set up CircleCI-to-AWS pipelines and maintained &gt;80% PHPUnit test coverage.</li>
+            <li><strong>Media Processing &amp; Monitoring:</strong> Designed Laravel 9 backend schemas, FFmpeg/Docker media workflows, and automated operational alerting via Telegram bots and MongoDB logs.</li>
           </ul>
-          <div class="tech-line">Stack: PHP (Laravel 9, CakePHP), Node.js, MySQL, MongoDB, Redis, Docker, FFmpeg, CircleCI, AWS</div>
+          <div class="tech-line">Stack: PHP (Laravel 9, CakePHP), Node.js, MySQL, MongoDB, Redis, Docker, FFmpeg, CircleCI, GitHub Actions, AWS</div>
         </article>
 
         <article class="role">
@@ -466,27 +467,28 @@
             <span class="role-meta">01/2015 – 03/2019 · Japan Market</span>
           </div>
           <ul>
-            <li><strong>Japanese EdTech Learning Platform (Team: 10):</strong> Designed and built JWT-authenticated RESTful APIs, maintained &gt;80% PHPUnit coverage, bridged technical requirements directly with the Japan-side JPD team, and supported project planning and technical bidding.</li>
+            <li><strong>API Development &amp; Japan-Side Coordination:</strong> Designed and built JWT-authenticated RESTful APIs in a 10-member team, maintained &gt;80% PHPUnit coverage, bridged technical requirements directly with the Japan-side team, and supported project planning and technical bidding.</li>
           </ul>
           <div class="tech-line">Stack: PHP (CodeIgniter, Laravel, CakePHP, Yii), AngularJS, MySQL, MongoDB, Elasticsearch, Redis, JWT, PHPUnit</div>
         </article>
       </section>
 
       <section>
-        <h2>Earlier Experience &amp; Notable Highlights (2011 – 2014)</h2>
+        <h2>Earlier Experience (2011 – 2014)</h2>
         <ul class="compact-list">
-          <li><strong>Keypay.gov.vn — Vietnam Government Online Payment Gateway (Team Leader Back-End | Team: 6):</strong> Architected public-service payment processing backend on Oracle DB and Yii Framework, integrating national banking networks (Smartlink, Banknetvn) under government security standards with automated reconciliation reporting.</li>
+          <li><strong>Payment Backend Development (Team Leader Back-End):</strong> Architected a payment processing backend on Oracle and Yii Framework, with banking network integration and automated reconciliation reporting.</li>
           <li><strong>PeaceSoft Solutions Corp (PHP Developer, 11/2011 – 12/2014):</strong> Built and operated high-traffic Vietnamese Internet platforms including <strong>Chodientu.vn</strong> (million-item e-commerce marketplace with Sphinx Search, Memcache, MongoDB), <strong>Playviet.net</strong> (multi-carrier game top-up gateway with transaction reconciliation and retry mechanisms), Saobang.vn, Popnet.vn, and Adnet.vn.</li>
-          <li><strong>International Commercial Systems:</strong> Delivered recurring subscription billing, solar energy management portals for Australian clients, and international coupon aggregation platforms.</li>
+          <li><strong>International Web Development:</strong> Developed subscription billing and other web applications for overseas markets.</li>
         </ul>
       </section>
 
       <section>
         <h2>Education &amp; Community Leadership</h2>
         <ul class="compact-list">
-          <li><strong>Hanoi University of Industry</strong> — B.S. in Information Technology (2009 – 2013)</li>
+          <li><strong>Hanoi University of Industry</strong> — Engineer's Degree in Information Technology (2009 – 2013)</li>
           <li><strong>AITI-Aptech</strong> — Higher Diploma in PHP &amp; MySQL, Distinction (2009 – 2011)</li>
-          <li><strong>Community Admin — Vietnam PHP Community</strong> (01/2012 – Present): 14+ years mentoring engineers, reviewing technical problems, and fostering software engineering knowledge sharing.</li>
+          <li><strong>Community Admin — Vietnam PHP Community</strong> (01/2012 – Present): Community administration, technical Q&amp;A, and software engineering knowledge sharing.</li>
+          <li><strong>Languages:</strong> Vietnamese (Native), English (Intermediate)</li>
         </ul>
       </section>
     </div>
@@ -496,7 +498,7 @@
       <section>
         <h2>Tóm Tắt Chuyên Môn</h2>
         <p class="summary">
-          Technical Lead &amp; Senior Software Engineer với <strong>hơn 14 năm kinh nghiệm</strong> thiết kế kiến trúc, phát triển sản phẩm và dẫn dắt đội ngũ kỹ thuật (<strong>3–15 kỹ sư</strong>) cho các hệ thống phần mềm doanh nghiệp tại <strong>thị trường Nhật Bản và Việt Nam</strong> (Retail ERP/POS, Ticketing đa tenant, Cổng thanh toán Chính phủ, Healthcare, Thương mại điện tử). Thế mạnh cốt lõi về hệ sinh thái <strong>PHP (Laravel, CakePHP, Yii)</strong>, mở rộng thành công sang <strong>Python (Django REST Framework)</strong>, <strong>Vue 3 / React / Next.js</strong> và hạ tầng <strong>AWS Cloud</strong>. Định hướng phát triển sâu vào vai trò <strong>Solution Architect / Engineering Manager</strong>.
+          Technical Lead &amp; Senior Software Engineer với <strong>hơn 14 năm kinh nghiệm</strong> thiết kế kiến trúc, phát triển sản phẩm và dẫn dắt đội ngũ kỹ thuật (<strong>3–15 kỹ sư</strong>) cho các hệ thống phần mềm doanh nghiệp tại <strong>thị trường Nhật Bản và Việt Nam</strong> (Bán lẻ, Bán vé, Thanh toán, Y tế, Thương mại điện tử). Thế mạnh cốt lõi về hệ sinh thái <strong>PHP (Laravel, CakePHP, Yii)</strong>, mở rộng thành công sang <strong>Python (Django REST Framework)</strong>, <strong>Vue 3 / React / Next.js</strong> và hạ tầng <strong>AWS Cloud</strong>. Định hướng phát triển sâu vào vai trò <strong>Solution Architect / Engineering Manager</strong>.
         </p>
       </section>
 
@@ -504,16 +506,16 @@
         <h2>Kỹ Năng Cốt Lõi</h2>
         <div class="skills-grid">
           <div class="skill-cat">Kiến trúc &amp; Hệ thống</div>
-          <div class="skill-val">System Design, Multi-Tenant Architecture, Multi-Database Routing, Cross-Service SSO (Private Broker), Serverless ETL &amp; Stream Processing, Legacy Migration, Offline-First POS (IndexedDB), Payment &amp; Escrow, JWT/RBAC, OpenAPI/Swagger</div>
+          <div class="skill-val">System Design, Multi-Tenant Architecture, Multi-Database Routing, Cross-Service SSO, Serverless ETL &amp; Event-Driven Processing, Legacy Migration, Offline-First Web Apps (IndexedDB), Payment &amp; Escrow, JWT/RBAC, OpenAPI/Swagger</div>
 
           <div class="skill-cat">Backend</div>
           <div class="skill-val">PHP 7.x–8.x (Laravel 5–12, CakePHP, Yii/Yii2, CodeIgniter), Python 3.12 (Django 5.x, Django REST Framework), Node.js</div>
 
           <div class="skill-cat">Cơ sở dữ liệu &amp; Search</div>
-          <div class="skill-val">PostgreSQL, MySQL, MariaDB, Oracle, SQL Server, MongoDB, Redis (Caching, Pub/Sub), Memcache, Elasticsearch, Sphinx Search</div>
+          <div class="skill-val">PostgreSQL, MySQL, Oracle, SQL Server, MongoDB, Redis (Caching, Pub/Sub), Memcache, Elasticsearch, Sphinx Search</div>
 
           <div class="skill-cat">Cloud &amp; DevOps</div>
-          <div class="skill-val">AWS (ECS, RDS, S3, Lambda, Glue 5.0, SAM / CloudFormation, CloudFront, SES, CloudWatch, Glacier Deep Archive, CodePipeline, CodeBuild), Docker, Sakura Cloud, CI/CD (AWS CodePipeline/CodeBuild, GitHub Actions, CircleCI, Bitbucket Pipelines)</div>
+          <div class="skill-val">AWS (ECS, RDS, S3, Lambda, Glue 5.0, SAM / CloudFormation, CloudFront, SES, CloudWatch, Glacier Deep Archive, CodePipeline, CodeBuild), Docker, Sakura Cloud, CI/CD (AWS CodePipeline/CodeBuild, GitHub Actions, CircleCI)</div>
 
           <div class="skill-cat">Frontend</div>
           <div class="skill-val">Vue 3 (Vuetify, Pinia, Vuex, Vite, Webpack), React 19, TypeScript, Next.js, Tailwind CSS, MUI, AG Grid</div>
@@ -528,22 +530,17 @@
 
         <article class="role">
           <div class="role-header">
-            <h3 class="role-title"><span class="role-company">VTI Group</span> — PHP Leader / Technical Lead</h3>
+            <h3 class="role-title"><span class="role-company">VTI Group</span> — Developer, vai trò dự án: PHP Leader / Technical Lead</h3>
             <span class="role-meta">09/2024 – Hiện tại · Thị trường Nhật Bản</span>
           </div>
           <ul>
-            <li><strong>Quản trị kỹ thuật &amp; đa dự án:</strong> Dẫn dắt đội ngũ 3–10 kỹ sư triển khai song song 5+ dự án phần mềm doanh nghiệp Nhật Bản (Retail ERP, Bán vé thể thao, Sàn giao dịch thứ cấp, Chuỗi nhà thuốc, POS); thiết lập coding standards, quy trình code review và chuẩn hóa CI/CD trên AWS CodeBuild + ECS (blue-green deployment).</li>
-            <li><strong>Nền tảng Phân phối &amp; Vận hành Chuỗi Siêu thị Nhật Bản (2026 – Hiện tại | Team: 4):</strong> Mở rộng sang <strong>Python 3.12 / Django 5.x / DRF, PostgreSQL, Vue 3 và AWS</strong> để thiết kế, triển khai cổng vận hành bán lẻ hợp nhất gồm 10+ microservices &amp; subdomains:
-              <ul>
-                <li><em>Các phân hệ Core &amp; Nghiệp vụ hàng hóa:</em> Phân phối trung tâm (Distribution Core), <strong>Vendor Estimation &amp; Negotiation</strong> (báo giá/đàm phán nhà cung cấp, kiểm tra mã JAN, xử lý Excel/S3, 3 kết nối PostgreSQL), Phê duyệt danh mục đa cấp, Kiểm tra trưng bày, Bảo trì Master Data, Quy trình nội bộ, Inquiry &amp; Support — hợp nhất trên Vue 3 Portal (Vite/Pinia &amp; Webpack/Vuex, Vuetify, Tailwind CSS), <strong>Private Broker SSO</strong>, JWT RBAC và kiểm thử tự động Playwright E2E.</li>
-                <li><em>Store Data Analytics (SPH thời gian thực) &amp; Lot Management:</em> Xây dựng dashboard phân tích doanh thu/giờ công (SPH) với 2 <strong>AWS Lambda VPC Stream Processors</strong> (nạp dữ liệu POS &amp; giờ công chấm công từ S3 Data Lake → PostgreSQL); triển khai Lot Management dùng multi-DB routing (3 CSDL), in tem nhãn tự động qua <strong>PrintNode API</strong> và lưu trữ 40 tháng trên <strong>AWS Glacier Deep Archive</strong>.</li>
-                <li><em>Nền tảng Serverless Batch &amp; ETL tập trung:</em> Chuẩn hóa toàn bộ batch/ETL định kỳ bằng <strong>AWS Glue 5.0</strong>, <strong>AWS Lambda</strong> dùng Shared Python Layer, quản trị hạ tầng bằng mã nguồn (IaC) với <strong>AWS SAM / CloudFormation</strong> và CI/CD đa môi trường qua <strong>AWS CodePipeline &amp; CodeBuild</strong>.</li>
-              </ul>
-            </li>
-            <li><strong>Hệ sinh thái Bán vé &amp; Fanclub Thể thao Chuyên nghiệp Nhật Bản (2025 – 2026 | Team: 3–5):</strong> Đảm nhiệm vai trò Team Lead hệ thống giao dịch vé thứ cấp (resale) và Backend chủ chốt cho nền tảng bán vé &amp; fanclub đa tenant phục vụ hàng chục nghìn giao dịch mỗi mùa giải. Tích hợp cổng thanh toán GMO PG (xử lý callback bảo mật), cơ chế escrow, lưu trữ MinIO và tự động sinh tài liệu OpenAPI (L5-Swagger).</li>
-            <li><strong>Chuyển đổi Hệ thống Legacy &amp; Đổi mới POS (2024 – 2026 | Team: 5–10):</strong> Migrate hệ thống batch từ .NET/SQL Server sang Laravel 11/MySQL kèm reconciliation script kiểm chứng toàn vẹn dữ liệu. Tham gia phát triển hệ thống POS trên Oracle DB với 40+ màn hình thu ngân React 19/TypeScript, lưu trữ offline bằng IndexedDB và tìm kiếm dữ liệu lớn qua AG Grid.</li>
+            <li><strong>Dẫn dắt kỹ thuật:</strong> Dẫn dắt nhóm 3–10 kỹ sư triển khai song song nhiều dự án phần mềm doanh nghiệp cho thị trường Nhật Bản; thiết lập coding standards, quy trình code review và CI/CD trên AWS với ECS blue-green deployment.</li>
+            <li><strong>Backend &amp; Kiến trúc:</strong> Thiết kế và phát triển backend nhiều service bằng <strong>Python (Django / DRF)</strong> và <strong>PHP (Laravel)</strong>, gồm thiết kế đa tenant, multi-database routing, SSO giữa các hệ thống, JWT RBAC và tài liệu OpenAPI.</li>
+            <li><strong>Cloud &amp; Serverless:</strong> Xây dựng xử lý theo sự kiện và nền tảng batch/ETL tập trung bằng <strong>AWS Lambda</strong>, <strong>AWS Glue 5.0</strong>; quản trị hạ tầng bằng mã nguồn với <strong>AWS SAM / CloudFormation</strong>, CI/CD đa môi trường qua CodePipeline và CodeBuild, lưu trữ dài hạn trên S3 Glacier Deep Archive.</li>
+            <li><strong>Thanh toán &amp; Giao dịch:</strong> Tích hợp cổng thanh toán với xử lý callback bảo mật và triển khai luồng giao dịch ký quỹ (escrow).</li>
+            <li><strong>Chuyển đổi hệ thống cũ &amp; Frontend:</strong> Chuyển đổi xử lý batch từ .NET/SQL Server sang Laravel/MySQL kèm đối soát dữ liệu tự động; tham gia phát triển giao diện React 19/TypeScript có lưu trữ offline (IndexedDB), bảng dữ liệu lớn và ứng dụng Vue 3 có kiểm thử Playwright E2E.</li>
           </ul>
-          <div class="tech-line">Stack: PHP Laravel 11–12, Python 3.12 / Django 5.x / DRF, Vue 3 (Pinia/Vuex, Vuetify, Vite), React 19, TypeScript, PostgreSQL, MySQL, Oracle, Redis, Docker, Playwright, AWS (ECS, Lambda, Glue 5.0, SAM/CloudFormation, RDS, S3, CodePipeline, CodeBuild, Glacier, CloudWatch), PrintNode</div>
+          <div class="tech-line">Stack: PHP Laravel 11–12, Python 3.12 / Django 5.x / DRF, Vue 3 (Pinia/Vuex, Vuetify, Vite, Webpack), Tailwind CSS, React 19, TypeScript, MUI, AG Grid, Storybook, Jest, PostgreSQL, MySQL, Oracle, Redis, Docker, Playwright, AWS (ECS, Lambda, Glue 5.0, SAM/CloudFormation, RDS, S3, CodePipeline, CodeBuild, Glacier, CloudWatch, CloudFront, SES)</div>
         </article>
 
         <article class="role">
@@ -552,10 +549,10 @@
             <span class="role-meta">07/2022 – 06/2024 · Thị trường Nhật Bản</span>
           </div>
           <ul>
-            <li><strong>Dẫn dắt quy mô lớn:</strong> Quản lý kỹ thuật đồng thời 5 dự án Nhật Bản với quy mô 5–15 kỹ sư; đảm bảo chất lượng mã nguồn qua PHPStan, PHPUnit, code review và đào tạo kỹ thuật nội bộ.</li>
-            <li><strong>Nền tảng Việc làm Y tế Nhật Bản (Team: 15):</strong> Quản lý dự án quy mô lớn nhất tại đơn vị (15 kỹ sư); thiết kế kiến trúc tìm kiếm đa chiều &amp; geo-search với Elasticsearch kết hợp matching hồ sơ ứng viên.</li>
-            <li><strong>Sàn Giao dịch &amp; Đấu giá Ô tô Nhật Bản (Team: 7):</strong> Dẫn dắt phát triển hệ thống đấu giá real-time bằng Redis Pub/Sub, tích hợp third-party API định giá/lịch sử xe và tối ưu caching/query cho catalog lớn.</li>
-            <li><strong>Các Nền tảng Headless &amp; Bảo mật Dữ liệu Nhật Bản (Team: 5–8):</strong> Thiết kế kiến trúc headless API Laravel + Next.js 13 App Router, rate limiting, tìm kiếm full-text Elasticsearch, triển khai trên AWS &amp; Sakura Cloud đáp ứng yêu cầu bảo vệ dữ liệu cá nhân Nhật Bản.</li>
+            <li><strong>Dẫn dắt đội ngũ &amp; Chất lượng:</strong> Quản lý kỹ thuật 5 dự án cho thị trường Nhật Bản với quy mô 5–15 kỹ sư; đảm bảo chất lượng qua PHPStan, PHPUnit, code review và đào tạo kỹ thuật nội bộ.</li>
+            <li><strong>Tìm kiếm &amp; Ghép nối dữ liệu:</strong> Thiết kế kiến trúc tìm kiếm đa tiêu chí, geo-search và matching với Elasticsearch, MySQL, Redis trên AWS.</li>
+            <li><strong>Xử lý thời gian thực:</strong> Thiết kế luồng xử lý real-time bằng Redis Pub/Sub, tích hợp API bên thứ ba, tối ưu truy vấn và caching.</li>
+            <li><strong>Kiến trúc Headless &amp; Bảo vệ dữ liệu:</strong> Xây dựng API Laravel tách rời với Next.js 13 App Router, rate limiting, tìm kiếm full-text và các biện pháp bảo vệ dữ liệu cá nhân theo yêu cầu Nhật Bản trên AWS và Sakura Cloud.</li>
           </ul>
           <div class="tech-line">Stack: PHP 7.x–8.x, Laravel 9–11, Next.js 13, Vue.js, MySQL, Elasticsearch, Redis, Docker, CircleCI, AWS, Sakura Cloud</div>
         </article>
@@ -566,10 +563,10 @@
             <span class="role-meta">03/2019 – 06/2022 · Thị trường Nhật Bản</span>
           </div>
           <ul>
-            <li><strong>Nền tảng Hoàn tiền Crypto (Team: 4):</strong> Dẫn dắt team làm việc trực tiếp với khách hàng Nhật, thiết kế ERD/kiến trúc hệ thống bằng CakePHP, MySQL, Redis, Node.js; thiết lập CI/CD CircleCI lên AWS và duy trì PHPUnit coverage &gt;80%.</li>
-            <li><strong>Hệ thống Quản lý &amp; Dựng ảnh 3D Nha khoa (Team: 3):</strong> Thiết kế CSDL Laravel 9, xử lý media qua FFmpeg/Docker và xây dựng hệ thống giám sát/cảnh báo tự động qua Telegram bot &amp; MongoDB logs.</li>
+            <li><strong>Dẫn dắt Backend:</strong> Phụ trách kiến trúc backend, thiết kế ERD và trao đổi kỹ thuật trực tiếp với phía Nhật Bản, sử dụng CakePHP, MySQL, Redis, Node.js; thiết lập CI/CD CircleCI lên AWS và duy trì PHPUnit coverage &gt;80%.</li>
+            <li><strong>Xử lý Media &amp; Giám sát:</strong> Thiết kế CSDL Laravel 9, luồng xử lý media bằng FFmpeg/Docker và hệ thống cảnh báo vận hành tự động qua Telegram bot, MongoDB logs.</li>
           </ul>
-          <div class="tech-line">Stack: PHP (Laravel 9, CakePHP), Node.js, MySQL, MongoDB, Redis, Docker, FFmpeg, CircleCI, AWS</div>
+          <div class="tech-line">Stack: PHP (Laravel 9, CakePHP), Node.js, MySQL, MongoDB, Redis, Docker, FFmpeg, CircleCI, GitHub Actions, AWS</div>
         </article>
 
         <article class="role">
@@ -578,18 +575,18 @@
             <span class="role-meta">01/2015 – 03/2019 · Thị trường Nhật Bản</span>
           </div>
           <ul>
-            <li><strong>Nền tảng Học tiếng Anh Thị trường Nhật (Team: 10):</strong> Thiết kế và phát triển RESTful API xác thực JWT, duy trì PHPUnit coverage &gt;80%, làm cầu nối kỹ thuật trực tiếp với team JPD (Nhật Bản) và hỗ trợ lập kế hoạch/đấu thầu dự án.</li>
+            <li><strong>Phát triển API &amp; Phối hợp với phía Nhật:</strong> Thiết kế và phát triển RESTful API xác thực JWT trong nhóm 10 người, duy trì PHPUnit coverage &gt;80%, làm cầu nối kỹ thuật trực tiếp với phía Nhật Bản và hỗ trợ lập kế hoạch, đấu thầu dự án.</li>
           </ul>
           <div class="tech-line">Stack: PHP (CodeIgniter, Laravel, CakePHP, Yii), AngularJS, MySQL, MongoDB, Elasticsearch, Redis, JWT, PHPUnit</div>
         </article>
       </section>
 
       <section>
-        <h2>Kinh Nghiệm &amp; Dự Án Tiêu Biểu Giai Đoạn Đầu (2011 – 2014)</h2>
+        <h2>Kinh Nghiệm Giai Đoạn Đầu (2011 – 2014)</h2>
         <ul class="compact-list">
-          <li><strong>Keypay.gov.vn — Cổng Thanh toán Trực tuyến Chính phủ Việt Nam (Team Leader Back-End | Team: 6):</strong> Thiết kế và phát triển backend thanh toán dịch vụ công trên Oracle Database &amp; Yii Framework, tích hợp mạng thanh toán quốc gia Smartlink &amp; Banknetvn đáp ứng chuẩn bảo mật Chính phủ kèm hệ thống đối soát báo cáo.</li>
+          <li><strong>Phát triển Backend Thanh toán (Team Leader Back-End):</strong> Thiết kế và phát triển backend xử lý thanh toán trên Oracle và Yii Framework, tích hợp mạng ngân hàng và đối soát, báo cáo tự động.</li>
           <li><strong>PeaceSoft Solutions Corp (PHP Developer, 11/2011 – 12/2014):</strong> Phát triển và vận hành các sản phẩm Internet traffic cao tại Việt Nam: <strong>Chodientu.vn</strong> (sàn TMĐT hàng triệu sản phẩm với Sphinx Search, Memcache, MongoDB), <strong>Playviet.net</strong> (cổng nạp thẻ game đa nhà mạng, đối soát &amp; retry), Saobang.vn, Popnet.vn và Adnet.vn.</li>
-          <li><strong>Hệ thống Thương mại Quốc tế:</strong> Phát triển hệ thống subscription billing, quản lý năng lượng mặt trời cho khách hàng Úc và chuỗi nền tảng tổng hợp mã giảm giá quốc tế.</li>
+          <li><strong>Phát triển Web Quốc tế:</strong> Phát triển hệ thống thanh toán thuê bao định kỳ và các ứng dụng web cho thị trường nước ngoài.</li>
         </ul>
       </section>
 
@@ -598,7 +595,8 @@
         <ul class="compact-list">
           <li><strong>Đại học Công nghiệp Hà Nội</strong> — Kỹ sư Công nghệ Thông tin (2009 – 2013)</li>
           <li><strong>AITI-Aptech</strong> — Chứng chỉ PHP &amp; MySQL loại Giỏi (2009 – 2011)</li>
-          <li><strong>Admin Cộng đồng PHP Việt Nam</strong> (01/2012 – Hiện tại): Hơn 14 năm quản trị cộng đồng, hỗ trợ kỹ thuật, chia sẻ kiến trúc và kết nối cơ hội nghề nghiệp.</li>
+          <li><strong>Admin Cộng đồng PHP Việt Nam</strong> (01/2012 – Hiện tại): Quản trị cộng đồng, hỗ trợ kỹ thuật và chia sẻ kiến thức phát triển phần mềm.</li>
+          <li><strong>Ngôn ngữ:</strong> Tiếng Việt (Bản ngữ), Tiếng Anh (Trung bình)</li>
         </ul>
       </section>
     </div>
@@ -618,11 +616,14 @@
       const d = ['gmail', 'com'].join('.');
       const addr = u + '@' + d;
       const btn = document.getElementById('email-btn');
+      if (!btn) return;
       const link = document.createElement('a');
       link.href = 'mailto:' + addr;
       link.textContent = addr;
       btn.replaceWith(link);
     }
+
+    window.addEventListener('beforeprint', revealEmail);
 
     (function initLang() {
       const params = new URLSearchParams(window.location.search);
